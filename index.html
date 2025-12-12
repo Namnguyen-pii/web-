@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MyBook - Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #e9ebee;
+        }
+
+        /* ---- Thanh trên cùng ---- */
+        .topbar {
+            background: #1877f2;
+            padding: 12px 20px;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* ---- Layout trang ---- */
+        .container {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+            padding: 0 20px;
+        }
+
+        .left {
+            width: 45%;
+            padding-right: 20px;
+        }
+
+        .left h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #1c1e21;
+        }
+
+        .right {
+            width: 30%;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 8px rgba(0,0,0,0.15);
+        }
+
+        /* ---- Form đăng nhập ---- */
+        .input-box {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            font-size: 16px;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background: #1877f2;
+            border: none;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background: #145fcc;
+        }
+
+        .forgot {
+            text-align: center;
+            margin-top: 10px;
+            color: #1877f2;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="topbar">
+        MyBook
+    </div>
+
+    <div class="container">
+        <!-- Cột trái -->
+        <div class="left">
+            <h2>MyBook giúp bạn kết nối và chia sẻ với mọi người.</h2>
+        </div>
+
+        <!-- Cột phải -->
+        <div class="right">
+            <input type="text" class="input-box" placeholder="Email hoặc số điện thoại">
+            <input type="password" class="input-box" placeholder="Mật khẩu">
+            <button class="login-btn" onclick="login()">Đăng nhập</button>
+
+            <div class="forgot">Quên mật khẩu?</div>
+        </div>
+    </div>
+
+    <script>
+        function login() {
+            alert("Đăng nhập thành công (mô phỏng)!");
+        }
+    </script>
+
+</body>
+</html>
